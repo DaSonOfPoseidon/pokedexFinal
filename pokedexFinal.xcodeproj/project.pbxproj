@@ -14,6 +14,13 @@
 		7A22444D2BDD54CC00E4D7CB /* pokedexFinalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A22444C2BDD54CC00E4D7CB /* pokedexFinalTests.swift */; };
 		7A2244572BDD54CC00E4D7CB /* pokedexFinalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2244562BDD54CC00E4D7CB /* pokedexFinalUITests.swift */; };
 		7A2244592BDD54CC00E4D7CB /* pokedexFinalUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2244582BDD54CC00E4D7CB /* pokedexFinalUITestsLaunchTests.swift */; };
+		7A22446A2BDD550800E4D7CB /* PokeImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2244692BDD550800E4D7CB /* PokeImageView.swift */; };
+		7A2D33352BDD563F00355857 /* PokemonData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D33342BDD563F00355857 /* PokemonData.swift */; };
+		7A2D33372BDD56C300355857 /* PokedexModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D33362BDD56C300355857 /* PokedexModel.swift */; };
+		7A2D333B2BDD6EF400355857 /* PokeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D333A2BDD6EF400355857 /* PokeRowView.swift */; };
+		7A2D333E2BDD751A00355857 /* PokeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D333D2BDD751A00355857 /* PokeDetailView.swift */; };
+		7A2D33452BE4231C00355857 /* moves.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A2D33422BE4231C00355857 /* moves.json */; };
+		7A2D334A2BE6AF7200355857 /* pokedex.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A2D33482BE4232E00355857 /* pokedex.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +51,13 @@
 		7A2244522BDD54CC00E4D7CB /* pokedexFinalUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pokedexFinalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A2244562BDD54CC00E4D7CB /* pokedexFinalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pokedexFinalUITests.swift; sourceTree = "<group>"; };
 		7A2244582BDD54CC00E4D7CB /* pokedexFinalUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pokedexFinalUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7A2244692BDD550800E4D7CB /* PokeImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeImageView.swift; sourceTree = "<group>"; };
+		7A2D33342BDD563F00355857 /* PokemonData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonData.swift; sourceTree = "<group>"; };
+		7A2D33362BDD56C300355857 /* PokedexModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokedexModel.swift; sourceTree = "<group>"; };
+		7A2D333A2BDD6EF400355857 /* PokeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeRowView.swift; sourceTree = "<group>"; };
+		7A2D333D2BDD751A00355857 /* PokeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeDetailView.swift; sourceTree = "<group>"; };
+		7A2D33422BE4231C00355857 /* moves.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = moves.json; sourceTree = "<group>"; };
+		7A2D33482BE4232E00355857 /* pokedex.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = pokedex.json; path = Data/pokedex.json; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +88,9 @@
 		7A22442F2BDD54C900E4D7CB = {
 			isa = PBXGroup;
 			children = (
+				7A2D33472BE4232200355857 /* Data */,
+				7A2D33362BDD56C300355857 /* PokedexModel.swift */,
+				7A2D333C2BDD707B00355857 /* Helpers */,
 				7A22443A2BDD54C900E4D7CB /* pokedexFinal */,
 				7A22444B2BDD54CC00E4D7CB /* pokedexFinalTests */,
 				7A2244552BDD54CC00E4D7CB /* pokedexFinalUITests */,
@@ -125,6 +142,26 @@
 				7A2244582BDD54CC00E4D7CB /* pokedexFinalUITestsLaunchTests.swift */,
 			);
 			path = pokedexFinalUITests;
+			sourceTree = "<group>";
+		};
+		7A2D333C2BDD707B00355857 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				7A2D333A2BDD6EF400355857 /* PokeRowView.swift */,
+				7A2D333D2BDD751A00355857 /* PokeDetailView.swift */,
+				7A2D33342BDD563F00355857 /* PokemonData.swift */,
+				7A2244692BDD550800E4D7CB /* PokeImageView.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		7A2D33472BE4232200355857 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				7A2D33482BE4232E00355857 /* pokedex.json */,
+				7A2D33422BE4231C00355857 /* moves.json */,
+			);
+			path = Data;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -231,6 +268,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A2D334A2BE6AF7200355857 /* pokedex.json in Resources */,
+				7A2D33452BE4231C00355857 /* moves.json in Resources */,
 				7A2244432BDD54CC00E4D7CB /* Preview Assets.xcassets in Resources */,
 				7A2244402BDD54CC00E4D7CB /* Assets.xcassets in Resources */,
 			);
@@ -257,8 +296,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A2D333B2BDD6EF400355857 /* PokeRowView.swift in Sources */,
 				7A22443E2BDD54C900E4D7CB /* ContentView.swift in Sources */,
 				7A22443C2BDD54C900E4D7CB /* pokedexFinalApp.swift in Sources */,
+				7A2D333E2BDD751A00355857 /* PokeDetailView.swift in Sources */,
+				7A22446A2BDD550800E4D7CB /* PokeImageView.swift in Sources */,
+				7A2D33372BDD56C300355857 /* PokedexModel.swift in Sources */,
+				7A2D33352BDD563F00355857 /* PokemonData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
