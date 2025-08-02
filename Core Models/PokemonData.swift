@@ -1,60 +1,52 @@
-///
-/// This file has been through a lot and has lost his header along the way
-///
-/// Originally created by Jackson Keithley on 4/21/2024
+//
+//  PokemonData.swift
+//  pokedexFinal
+//
+//  Created by Jackson Keithley on 4/21/24.
+//
 
-import SwiftUI
 import Foundation
+import SwiftUI
 
-struct Pokemon: Codable, Identifiable {
-    let id: Int
-    let name: String
-    let type: [Types]
-    let base: Base
-    let strengths, weaknesses: [Types]
-
-    enum CodingKeys: String, CodingKey {
-        case id, name, type, base
-        case strengths = "Strengths"
-        case weaknesses = "Weaknesses"
+func decodePokemon(from filename: String) -> [Pokemon] {
+    guard let url = Bundle.main.url(forResource: filename, withExtension: "json"),
+          let data = try? Data(contentsOf: url) else {
+        fatalError("Failed to load \(filename).json from bundle.")
+    }
+    
+    let decoder = JSONDecoder()
+    do {
+        let pokemonData = try decoder.decode([Pokemon].self, from: data)
+        return pokemonData
+    } catch {
+        fatalError("Failed to decode data: \(error)")
     }
 }
 
-struct Base: Codable {
-    let hp: Int
-    let attack: Int?
-    let defense, spAttack, spDefense, speed: Int
+func isEven(_ num: Int) -> Bool { return num % 2 == 0 }
 
-    enum CodingKeys: String, CodingKey {
-        case hp = "HP"
-        case attack = "Attack"
-        case defense = "Defense"
-        case spAttack = "Sp. Attack"
-        case spDefense = "Sp. Defense"
-        case speed = "Speed"
+func typeColors(_ typeString: String) -> Color {
+    switch typeString {
+    case "Bug": return Color.green
+    case "Dark": return Color.black
+    case "Dragon": return Color.purple
+    case "Electric": return Color.yellow
+    case "Fairy": return Color.pink
+    case "Fighting": return Color.red
+    case "Fire": return Color.orange
+    case "Flying": return Color.blue.opacity(0.4)
+    case "Ghost": return Color.purple.opacity(0.6)
+    case "Grass": return Color.green.opacity(0.8)
+    case "Ground": return Color.brown.opacity(0.8)
+    case "Ice": return Color.cyan
+    case "Normal": return Color.gray
+    case "Poison": return Color.purple.opacity(0.7)
+    case "Psychic": return Color.pink.opacity(0.7)
+    case "Rock": return Color.brown
+    case "Steel": return Color.gray.opacity(0.5)
+    case "Water": return Color.blue
+    default: return Color.gray.opacity(0.2)
     }
-}
-
-enum Types: String, Codable {
-    case bug = "Bug"
-    case dark = "Dark"
-    case dragon = "Dragon"
-    case electric = "Electric"
-    case fairy = "Fairy"
-    case fighting = "Fighting"
-    case fire = "Fire"
-    case flying = "Flying"
-    case ghost = "Ghost"
-    case grass = "Grass"
-    case ground = "Ground"
-    case ice = "Ice"
-    case none = "None"
-    case normal = "Normal"
-    case poison = "Poison"
-    case psychic = "Psychic"
-    case rock = "Rock"
-    case steel = "Steel"
-    case water = "Water"
 }
 
 func typeColor(type: String) -> String {

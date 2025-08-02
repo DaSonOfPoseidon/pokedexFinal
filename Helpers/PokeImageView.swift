@@ -12,14 +12,17 @@ struct PokeImageView: View {
     var body: some View {
         Image(imgStr)
             .resizable()
-            .frame(width: 180, height: 180)
+            .offset(y: -10)
+            .frame(width: 150, height: 150)
             .shadow(radius: 7)
+            .padding(20)
             .background(Color.gray)
-            .cornerRadius(50)
+            .cornerRadius(20)
+
 
     }
 }
 
 #Preview {
-    PokeImageView(imgStr: "164")
+    PokeImageView(imgStr: "9")
 }

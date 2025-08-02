@@ -12,8 +12,20 @@ import SwiftUI
 
 struct ContentView: View {
     var pokedex: [Pokemon] = decodePokemon(from: "pokedex")
+
     var body: some View {
                 NavigationSplitView{
+                    VStack {
+                        Text("Jackson's Pokedex")
+                            .font(.largeTitle)
+                            .fontWeight(.bold)
+                            .padding(.top, 20)
+                            .padding(.bottom, 10)
+                            .shadow(radius: 10)
+                            .frame(width: 400)
+                    }
+                    .background(Color(hex: "#C0392B"))
+                    
                     ScrollView {
                         HStack(alignment: .top) {
                             VStack {
@@ -24,6 +36,7 @@ struct ContentView: View {
                                         } label: {
                                             PokeRowView(pokemon: pokemon)
                                         }
+                                        .buttonStyle(PlainButtonStyle())
                                     }
                                 }
                             }
@@ -33,8 +46,9 @@ struct ContentView: View {
                                         NavigationLink {
                                             PokeDetailView(pokemon: pokemon)
                                         } label: {
-                                            PokeRowView(pokemon: pokemon) //Update to the name underneath
+                                            PokeRowView(pokemon: pokemon)
                                         }
+                                        .buttonStyle(PlainButtonStyle())
                                     }
                                 }
                             }

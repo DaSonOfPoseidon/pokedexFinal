@@ -21,6 +21,9 @@
 		7A2D333E2BDD751A00355857 /* PokeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D333D2BDD751A00355857 /* PokeDetailView.swift */; };
 		7A2D33452BE4231C00355857 /* moves.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A2D33422BE4231C00355857 /* moves.json */; };
 		7A2D334A2BE6AF7200355857 /* pokedex.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A2D33482BE4232E00355857 /* pokedex.json */; };
+		7A2D334D2BE6D91D00355857 /* TypeBubbleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D334C2BE6D91C00355857 /* TypeBubbleView.swift */; };
+		7A2D334F2BE6E92300355857 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D334E2BE6E92300355857 /* StatsView.swift */; };
+		7A2D33532BE6F41100355857 /* StatBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D33522BE6F41100355857 /* StatBarView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +61,9 @@
 		7A2D333D2BDD751A00355857 /* PokeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeDetailView.swift; sourceTree = "<group>"; };
 		7A2D33422BE4231C00355857 /* moves.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = moves.json; sourceTree = "<group>"; };
 		7A2D33482BE4232E00355857 /* pokedex.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = pokedex.json; path = Data/pokedex.json; sourceTree = SOURCE_ROOT; };
+		7A2D334C2BE6D91C00355857 /* TypeBubbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypeBubbleView.swift; sourceTree = "<group>"; };
+		7A2D334E2BE6E92300355857 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		7A2D33522BE6F41100355857 /* StatBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatBarView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,7 +95,7 @@
 			isa = PBXGroup;
 			children = (
 				7A2D33472BE4232200355857 /* Data */,
-				7A2D33362BDD56C300355857 /* PokedexModel.swift */,
+				7A2D334B2BE6BDAF00355857 /* Core Models */,
 				7A2D333C2BDD707B00355857 /* Helpers */,
 				7A22443A2BDD54C900E4D7CB /* pokedexFinal */,
 				7A22444B2BDD54CC00E4D7CB /* pokedexFinalTests */,
@@ -148,8 +154,10 @@
 			isa = PBXGroup;
 			children = (
 				7A2D333A2BDD6EF400355857 /* PokeRowView.swift */,
+				7A2D334C2BE6D91C00355857 /* TypeBubbleView.swift */,
+				7A2D334E2BE6E92300355857 /* StatsView.swift */,
 				7A2D333D2BDD751A00355857 /* PokeDetailView.swift */,
-				7A2D33342BDD563F00355857 /* PokemonData.swift */,
+				7A2D33522BE6F41100355857 /* StatBarView.swift */,
 				7A2244692BDD550800E4D7CB /* PokeImageView.swift */,
 			);
 			path = Helpers;
@@ -162,6 +170,15 @@
 				7A2D33422BE4231C00355857 /* moves.json */,
 			);
 			path = Data;
+			sourceTree = "<group>";
+		};
+		7A2D334B2BE6BDAF00355857 /* Core Models */ = {
+			isa = PBXGroup;
+			children = (
+				7A2D33362BDD56C300355857 /* PokedexModel.swift */,
+				7A2D33342BDD563F00355857 /* PokemonData.swift */,
+			);
+			path = "Core Models";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -296,13 +313,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A2D334D2BE6D91D00355857 /* TypeBubbleView.swift in Sources */,
 				7A2D333B2BDD6EF400355857 /* PokeRowView.swift in Sources */,
 				7A22443E2BDD54C900E4D7CB /* ContentView.swift in Sources */,
 				7A22443C2BDD54C900E4D7CB /* pokedexFinalApp.swift in Sources */,
+				7A2D33532BE6F41100355857 /* StatBarView.swift in Sources */,
 				7A2D333E2BDD751A00355857 /* PokeDetailView.swift in Sources */,
 				7A22446A2BDD550800E4D7CB /* PokeImageView.swift in Sources */,
 				7A2D33372BDD56C300355857 /* PokedexModel.swift in Sources */,
 				7A2D33352BDD563F00355857 /* PokemonData.swift in Sources */,
+				7A2D334F2BE6E92300355857 /* StatsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

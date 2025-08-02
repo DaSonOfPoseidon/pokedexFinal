@@ -13,7 +13,12 @@ struct PokeRowView: View {
         VStack {
             PokeImageView(imgStr: String(pokemon.id))
             Text(pokemon.name)
-                .font(.subheadline)
+                .font(.title3)
+                .offset(y: -35)
+                .shadow(radius: 5)
+                .bold()
+
         }
+        .padding(.bottom, -30)
     }
 }
