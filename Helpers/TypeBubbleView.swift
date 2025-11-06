@@ -13,10 +13,8 @@ struct TypeBubbleView: View {
         Text(type)
             .font(.headline)
             .frame(width: 85, height: 35)
-            .background(Color(hex: (typeColor(type: type))))
+            .background(TypeColor(type: type).swiftUIColor)
             .cornerRadius(45)
-        
-            
     }
 }
 

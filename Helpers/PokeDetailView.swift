@@ -91,8 +91,10 @@ struct PokeDetailView: View {
 
 struct PokeDetailView_Previews: PreviewProvider {
     static var previews: some View {
-                let pokedex = decodePokemon(from: "pokedex")
-                PokeDetailView(pokemon: pokedex[4])
-            }
-
+        if case .success(let pokedex) = decodePokemon(from: "pokedex") {
+            PokeDetailView(pokemon: pokedex[4])
+        } else {
+            Text("Failed to load Pokemon data")
+        }
+    }
 }
